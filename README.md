@@ -1,4 +1,4 @@
-# CNN Vision Architectures — Detection, Segmentation & Reconstruction
+# CNN Architectures Task — Detection, Segmentation & Reconstruction
 
 A comparative study of convolutional neural network architectures across three computer vision tasks: object detection, semantic segmentation, and image reconstruction.
 
